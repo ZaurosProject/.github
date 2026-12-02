@@ -11,14 +11,17 @@
 
 SayrusProject impulsa proyectos que le sirven a la gente. No es un espacio de desarrollo: es una iniciativa de [Prendo](https://prendohn.com) para dar vida a ideas que mejoran la vida de la comunidad hondureña.
 
-## Proyectos
+## Proyectos de Prendo
 
-<p align="center"><img src="https://raw.githubusercontent.com/ZaurosProject/.github/main/assets/proyectos.svg" alt="Prendo, Prendo CV, Prendo Gaming y Agua Capital" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ZaurosProject/.github/main/assets/proyectos.svg" alt="Prendo, Prendo CV y Prendo Gaming" width="100%"></p>
 
-- **Prendo**: los emprendedores crean su página web desde el celular, sin programar.
-- **Prendo CV**: arma tu currículum y descárgalo en PDF.
-- **Prendo Gaming**: juegos con las marcas de negocios locales.
-- **Agua Capital** (en desarrollo): la historia del agua de Tegucigalpa con datos satelitales abiertos. Educativo y sin fines de lucro.
+* **Prendo:** los emprendedores crean su página web desde el celular, sin programar.
+* **Prendo CV:** arma tu currículum y descárgalo en PDF.
+* **Prendo Gaming:** juegos con las marcas de negocios locales.
+
+## Proyecto de SayrusProject
+
+<p align="center"><img src="https://raw.githubusercontent.com/ZaurosProject/.github/main/assets/agua-capital.svg" alt="Agua Capital, en desarrollo" width="100%"></p>
 
 ## Contacto
 
@@ -29,5 +32,3 @@ SayrusProject impulsa proyectos que le sirven a la gente. No es un espacio de de
 | Instagram de Prendo | [@prendo_hn](https://instagram.com/prendo_hn) |
 | Instagram personal | [@zuniga_14f](https://instagram.com/zuniga_14f) |
 | LinkedIn | [Alex Zuniga](https://www.linkedin.com/feed/) |
-
-<p align="center"><b>¿Tienes una idea para tu comunidad o quieres sumarte?</b><br>Escríbenos a <a href="mailto:info@prendohn.com">info@prendohn.com</a>.</p>
