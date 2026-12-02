@@ -13,7 +13,7 @@ SayrusProject impulsa proyectos que le sirven a la gente. No es un espacio de de
 
 ## Proyectos de Prendo
 
-<p align="center"><img src="https://raw.githubusercontent.com/ZaurosProject/.github/main/assets/proyectos.svg" alt="Prendo, Prendo CV y Prendo Gaming" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ZaurosProject/.github/main/assets/proyectos.svg?v=2" alt="Prendo, Prendo CV y Prendo Gaming" width="100%"></p>
 
 * **Prendo:** los emprendedores crean su página web desde el celular, sin programar.
 * **Prendo CV:** arma tu currículum y descárgalo en PDF.
